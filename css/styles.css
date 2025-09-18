@@ -1,0 +1,17 @@
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+h2, h5 {
+  font-weight: 600;
+}
+
+.card {
+  border-radius: 1rem;
+}
+
+video, canvas {
+  max-width: 100%;
+  height: auto;
+}
